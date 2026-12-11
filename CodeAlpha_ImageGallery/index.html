@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery | CodeAlpha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Image <span>Gallery</span></h1>
+    <p>A responsive gallery with filters and a lightbox — CodeAlpha Task 1</p>
+  </header>
+
+  <nav class="filters" aria-label="Image categories">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="nature">Nature</button>
+    <button class="filter-btn" data-filter="city">City</button>
+    <button class="filter-btn" data-filter="animals">Animals</button>
+    <button class="filter-btn" data-filter="tech">Tech</button>
+  </nav>
+
+  <main class="gallery" id="gallery"></main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image">&#10094;</button>
+    <figure class="lb-content">
+      <img id="lbImage" src="" alt="" />
+      <figcaption>
+        <span id="lbCaption"></span>
+        <span id="lbCounter"></span>
+      </figcaption>
+    </figure>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <footer>Made by Tarika S for the CodeAlpha Frontend Development Internship</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
